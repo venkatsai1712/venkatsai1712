@@ -1,4 +1,4 @@
-# Hi 👋, I'm Venkat Sai
+# Hi, I'm Venkat Sai
 
 ## 🚀 About Me
 - BTech CSE Student
@@ -20,8 +20,7 @@
 - Cloud
 
 ## 📈 GitHub Stats
-
-- https://github.com/anuraghazra/github-readme-stats
+![GitHub Streak](https://streak-stats.demolab.com?user=venkatsai1712&theme=tokyonight)
 
 ## 📫 Connect with Me
 
