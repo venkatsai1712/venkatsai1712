@@ -8,14 +8,13 @@
 
 ## 🛠️ Tech Stack
 - Languages: Java, JavaScript
-- Backend: Spring Boot
-- Database: PostgreSQL, MongoDB
-- Tools: Git, GitHub, VS Code
+- Backend: Spring Boot, REST APIs
+- Database: PostgreSQL
+- Testing: Junit, Mockito
+- Tools: Git, GitHub, VS Code, Docker, Intellij Idea, Postman
 
 ## 📚 Currently Learning
-- REST APIs
 - Authentication
-- Docker
 - System Design
 - Cloud
 
