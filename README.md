@@ -23,6 +23,6 @@
 
 ## 📫 Connect with Me
 
-- LinkedIn: www.linkedin.com/in/venkatsai1712
 - Email: illavenkatsai1712@gmail.com
-- Portfolio : portfolio-ecru-five-l6tw051y9d.vercel.app
+- [LinkedIn](www.linkedin.com/in/venkatsai1712)
+- [Portfolio](https://portfolio-ecru-five-l6tw051y9d.vercel.app)
